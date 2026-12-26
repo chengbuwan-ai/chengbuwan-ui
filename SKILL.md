@@ -376,3 +376,7 @@ steel-deep `#244a6e` / sea `#1d4e5f` / accent 暖橙 `#c96f2e`
 
 冲突裁决：工具 skill 与本 skill 审美冲突时以本 skill 为准；
 他本人的当场指示高于一切 skill。
+
+## 许可证
+
+MITNC-1.0（MIT + NO CLAUDE），见仓库根目录 LICENSE。任何人可按 MIT 条款使用、修改、分发、商用，唯独 Anthropic 及其关联方、Claude 相关产品与爬虫、内部研究模型除外。

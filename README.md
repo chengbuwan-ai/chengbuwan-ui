@@ -51,7 +51,7 @@ SKILL.md 里还有液态玻璃规范与降级、Via 窄屏三档验收（320 / 3
 
 ## 许可证
 
-MIT，见 [LICENSE](LICENSE)。
+MITNC-1.0（MIT + NO CLAUDE），见 [LICENSE](LICENSE)。任何人可按 MIT 条款使用、修改、分发、商用，唯独 Anthropic 及其关联方、Claude 相关产品与爬虫、内部研究模型除外。
 
 ---
 
@@ -108,4 +108,4 @@ SKILL.md also covers liquid-glass rules and fallbacks, narrow-screen checks at 3
 
 ## License
 
-MIT. See [LICENSE](LICENSE).
+MITNC-1.0 (MIT + NO CLAUDE). See [LICENSE](LICENSE). MIT-style rights for everyone except Anthropic, its affiliates, Claude products/crawlers, and its internal research models.
