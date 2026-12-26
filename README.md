@@ -2,13 +2,14 @@
 
 给 AI 用的 UI 设计总纲。做网页、落地页、博客、面板、下载页之前先读它，定页面类型和审美，再动手写代码。一句话：克制打底，完成度收尾。页面是示范，不是说明书。
 
-## 三种设计语言，不许混
+## 四种设计语言，不许混（v1.1.0）
 
 | 页面 | 语言 | 长什么样 |
 | --- | --- | --- |
 | 产品页 / 落地页 / 下载页 | Apple 味 | 超大标题、极致留白、产品视觉占主导、灰阶加一个彩色、一屏一句话 |
 | 文章页 / 博客 / 说明页 | 暖纸编辑风 | 暖纸底 `#faf6ef`、左对齐衬线大标题、发丝线、编号列表、钢蓝 `#2f5d8a` |
 | 面板 / 后台 / 控制台 | MNBT 简单上手 + 珍珠玻璃 | 布局一眼懂、操作路径短、液态玻璃只用在控件上 |
+| 官网 / 门户首页 | 粉彩柔光门户 | 暖桃粉→淡紫柔光底、倾斜漂浮功能卡、超大品牌字+橙句号、粉彩胶囊入口、液态玻璃可拖动滑动；克制不等于单调 |
 
 混搭是常见死法：产品页套暖纸衬线会显得小气，文章页套居中大标题就是模板感。类型定错，后面全错。
 
@@ -40,7 +41,7 @@ unzip chengbuwan-ui.zip -d ~/workspace/custom-skills/
 
 ## 演示页
 
-[demo.html](demo.html) 是单文件演示，34KB，无外部依赖，下载后浏览器直接打开。Apple 味排版、暗色模式、液态玻璃按钮都在里面，数值和 SKILL.md 对得上。
+[demo.html](demo.html) 是单文件演示，38KB，无外部依赖，下载后浏览器直接打开。v1.1.0 起是门户首页演示：粉彩柔光、漂浮功能卡、粉彩胶囊入口、液态玻璃 Dock 可拖动滑动（跟手拉伸、松手弹性吸附），同款骨架已上线 www.chengbuwan.com。
 
 ## 工艺来源
 
@@ -58,13 +59,14 @@ MIT，见 [LICENSE](LICENSE)。
 
 A UI design rulebook for AI agents. Read it before building any web page, landing page, blog, dashboard, or download page: pick the page type and the aesthetic first, then write code. In one line: restraint as the base, completeness as the finish. A page is a demonstration, not a manual.
 
-## Three design languages, never mixed
+## Four design languages, never mixed (v1.1.0)
 
 | Page | Language | What it looks like |
 | --- | --- | --- |
 | Product / landing / download | Apple-style | Oversized headlines, extreme whitespace, product visual in charge, grayscale plus one accent color, one sentence per screen |
 | Article / blog / docs | Warm-paper editorial | Warm paper `#faf6ef`, left-aligned serif headlines, hairlines, numbered lists, steel blue `#2f5d8a` |
 | Dashboard / admin / console | MNBT simplicity + pearl glass | Layout readable at a glance, short action paths, liquid glass on controls only |
+| Official site / portal home | Pastel-glow portal | Warm peach-to-lavender glow, tilted floating feature cards, oversized brand type with an orange full stop, pastel capsule entries, draggable liquid-glass controls; restraint is not monotony |
 
 Mixing them is the usual failure: warm-paper serif on a product page reads small; centered hero type on an article reads like a template. Get the type wrong and everything after it is wrong.
 
@@ -96,7 +98,7 @@ Other AI tools: no skill mechanism needed. Feed the full text of [SKILL.md](SKIL
 
 ## Demo
 
-[demo.html](demo.html) is a single-file demo, 34KB, no external dependencies. Download it and open it in a browser. Apple-style layout, dark mode, and liquid-glass buttons are all in there, with values matching SKILL.md.
+[demo.html](demo.html) is a single-file demo, 38KB, no external dependencies. Since v1.1.0 it is the portal-home demo: pastel glow, floating feature cards, pastel capsule entries, and a draggable liquid-glass dock (follows your finger, stretches, springs into place). The same skeleton runs live at www.chengbuwan.com.
 
 ## Where the craft numbers come from
 
